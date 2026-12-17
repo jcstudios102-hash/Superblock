@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jcstudios102-hash.github.io/JC-Studios/proyectos.html">
+  <meta property="og:site_name" content="Super Block">
+  <meta property="og:title" content="Super Block | Construimos confianza">
+  <meta property="og:description" content="Fabricación y comercialización de bloques para construcción, materiales y adoquines de calidad.">
+  <meta property="og:image" content="https://jcstudios102-hash.github.io/JC-Studios/imagenes/whatsapp-preview.png">
+  <meta property="og:image:secure_url" content="https://jcstudios102-hash.github.io/JC-Studios/imagenes/whatsapp-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de Super Block y presentación de la empresa">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Super Block | Construimos confianza">
+  <meta name="twitter:description" content="Fabricación y comercialización de bloques para construcción, materiales y adoquines de calidad.">
+  <meta name="twitter:image" content="https://jcstudios102-hash.github.io/JC-Studios/imagenes/whatsapp-preview.png">
+<meta name="theme-color" content="#101820">
+<meta name="description" content="Conoce los proyectos de adoquinamiento y construcción realizados con materiales Super Block.">
+<title>Proyectos realizados | Super Block</title>
+<link rel="icon" href="imagenes/superblock.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
+<script src="script.js?v=10" defer></script>
+<style>
+.projects-hero { min-height:510px; display:flex; align-items:center; position:relative; overflow:hidden; background:linear-gradient(105deg,rgba(17,25,21,.88),rgba(17,25,21,.36)),url('imagenes/proyectos/adoquinamiento-cuadrado-colores.jpg') center 58%/cover; color:#fff; }
+.projects-hero .container { padding-top:100px; padding-bottom:105px; }
+.projects-hero .eyebrow { color:#c6d49a; }
+.projects-hero h1 { max-width:850px; margin:22px 0; font:800 clamp(48px,7vw,88px)/.98 Manrope,sans-serif; letter-spacing:-.065em; }
+.projects-hero h1 span { color:#c3d18f; }
+.projects-hero p:not(.eyebrow) { max-width:620px; color:rgba(255,255,255,.86); font-size:17px; line-height:1.8; }
+.projects-intro { padding:78px 0 35px; }
+.projects-intro h2 { font:800 clamp(30px,4vw,46px)/1.1 Manrope,sans-serif; letter-spacing:-.05em; color:#20251f; }
+.projects-intro p:not(.eyebrow) { max-width:720px; color:#687064; line-height:1.8; }
+.projects-gallery { padding:18px 0 100px; }
+ .projects-gallery .project-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; gap:28px; }
+.projects-gallery .project-card { display:flex; flex-direction:column; min-width:0; border-radius:18px; overflow:hidden; background:#f7f8f4; box-shadow:0 12px 36px rgba(24,32,22,.08); }
+.projects-gallery .project-card--reverse .project-media,.projects-gallery .project-card--reverse .project-info { order:initial; }
+.projects-gallery .project-info { display:flex; flex:1; flex-direction:column; align-items:flex-start; padding:clamp(22px,2.4vw,34px); }
+.projects-gallery .project-info h3 { font-size:clamp(23px,2.5vw,32px); line-height:1.15; }
+.projects-gallery .project-media { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-auto-rows:clamp(145px,18vw,230px); gap:5px; width:100%; padding:5px; background:#e6e8e2; overflow:hidden; }
+.projects-gallery .project-media figure { display:block; position:relative; min-width:0; min-height:0; width:100%; height:100%; margin:0; overflow:hidden; background:#d8dedc; }
+.projects-gallery .project-media figure:first-child { grid-column:auto; min-height:0; aspect-ratio:auto; }
+.projects-gallery .project-media figure img { display:block; width:100%; height:100%; min-width:0; object-fit:cover; object-position:center; }
+.projects-gallery .project-media--single { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.projects-gallery .project-media--single figure:first-child { grid-column:auto; height:100%; aspect-ratio:auto; }
+.projects-gallery .project-media--carousel { display:block; padding:5px; }
+.projects-gallery .project-media--carousel .carousel__stage { width:100%; aspect-ratio:4/3; max-height:none; overflow:hidden; background:#d8dedc; }
+.projects-gallery .project-media--carousel .carousel__slide img { display:block; width:100%; height:100%; object-fit:cover; }
+.projects-gallery .project-info__tag { color:#77804f; }
+.projects-gallery .project-specs { margin:20px 0 24px; }
+.projects-gallery .project-info .button { margin-top:auto; padding-top:22px; }
+@media(max-width:760px){.projects-gallery .project-list{grid-template-columns:1fr;gap:22px}.projects-gallery .project-media{grid-auto-rows:clamp(150px,42vw,250px)}}
+@media(max-width:700px){.projects-hero{min-height:450px}.projects-hero .container{padding-top:75px;padding-bottom:75px}.projects-hero p:not(.eyebrow){font-size:15px}.projects-intro{padding-top:55px}.projects-gallery{padding-bottom:65px}}
+.projects-note { margin-top:34px; padding:24px 28px; border-left:3px solid #a8b77d; background:#f4f5ef; color:#626b5b; line-height:1.8; }
+@media(max-width:760px){.projects-gallery .project-list{grid-template-columns:1fr;gap:22px}}
+/* V10: las fotos ocupan todo el marco, sin franjas del fondo */
+.projects-gallery .project-media{padding:0!important;gap:4px!important;background:transparent!important;}
+.projects-gallery .project-media figure{width:100%;height:100%;min-height:0;background:transparent!important;}
+.projects-gallery .project-media figure img{width:100%;height:100%;display:block;object-fit:cover!important;object-position:center!important;}
+.projects-gallery .project-media--single{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-rows:clamp(220px,25vw,340px)!important;padding:0!important;}
+.projects-gallery .project-media--single figure:first-child{grid-column:1/-1!important;width:100%;height:100%;}
+.projects-gallery .project-media--carousel{padding:0!important;background:transparent!important;}
+.projects-gallery .project-media--carousel .carousel__stage{width:100%;aspect-ratio:4/3;overflow:hidden;}
+.projects-gallery .project-media--carousel .carousel__slide img{width:100%;height:100%;object-fit:cover!important;}
+@media(max-width:760px){.projects-gallery .project-media--single{grid-auto-rows:clamp(210px,58vw,330px)!important;}}
+@media(max-width:700px){.projects-hero{min-height:450px}.projects-hero .container{padding-top:75px;padding-bottom:75px}.projects-hero p:not(.eyebrow){font-size:15px}.projects-intro{padding-top:55px}.projects-gallery{padding-bottom:65px}.projects-gallery .project-media{min-height:0}.projects-gallery .project-media--single figure:first-child{min-height:0}.projects-gallery .project-media figure:first-child{min-height:180px}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="topbar"><div class="container topbar__inner"><span>Materiales confiables. Proyectos sólidos.</span><div class="topbar__links"><a href="index.html#contacto">Solicitar cotización</a></div></div></div>
+<header class="site-header" id="inicio">
+ <div class="container nav-wrap">
+  <a class="brand" href="index.html" aria-label="Super Block, inicio"><img class="brand__logo" src="imagenes/superblock.jpg" alt="Logotipo de Super Block"><span class="brand__text">SUPER<span>BLOCK</span><small>LÍDERES EN CALIDAD Y RESISTENCIA PARA TUS PROYECTOS</small></span></a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+  <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+   <a href="productos.html">Productos</a><a class="active" href="proyectos.html" aria-current="page">Proyectos</a><a href="nosotros.html">Nosotros</a><a href="index.html#ventajas">Ventajas</a><a href="index.html#contacto">Contacto</a><a class="button button--small button--dark" href="index.html#contacto">Cotizar ahora <span aria-hidden="true">↗</span></a>
+  </nav>
+ </div>
+</header>
+<main id="contenido">
+ <section class="projects-hero"><div class="container"><p class="eyebrow"><span></span> NUESTRA EXPERIENCIA EN OBRA</p><h1>Proyectos que hablan <span>por nosotros.</span></h1><p>Un recorrido por trabajos de adoquinamiento y espacios que han tomado forma con soluciones de Super Block. Cada proyecto cuenta una historia de esfuerzo, calidad y confianza.</p></div></section>
+ <section class="container projects-intro"><p class="eyebrow"><span></span> PORTAFOLIO SUPER BLOCK</p><h2>De nuestros materiales a grandes resultados.</h2><p>Conoce algunos de los trabajos realizados. Reunimos los proyectos que ya viste en la página de inicio con nuevas obras, en una galería ampliada para que puedas recorrerlos todos.</p></section>
+ <section class="container projects-gallery" aria-label="Galería de proyectos">
+  <div class="project-list">
+   <!-- Proyecto que también aparece en Inicio -->
+   <article class="project-card reveal">
+    <div class="project-media project-media--grid">
+     <figure><img src="imagenes/proyectos/parque-municipal-1.jpg" alt="Vista general del adoquinamiento del Parque Municipal" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/parque-municipal-2.jpg" alt="Camino adoquinado del Parque Municipal" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/parque-municipal-3.jpg" alt="Detalle del adoquín cuadrado instalado en el Parque Municipal" loading="lazy"></figure>
+    </div>
+    <div class="project-info"><p class="project-info__tag">ADOQUINAMIENTO · PROYECTO DESTACADO</p><h3>Parque Municipal</h3><p>Adoquinamiento de parque con adoquín cuadrado de 22 × 22 × 10 en colores rojo y amarillo.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Adoquinamiento de parque</dd></div><div><dt>Adoquín</dt><dd>Cuadrado 22 × 22 × 10</dd></div><div><dt>Colores</dt><dd><span class="swatch swatch--rojo" aria-hidden="true"></span> Rojo y <span class="swatch swatch--amarillo" aria-hidden="true"></span> amarillo</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquines">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+
+   <!-- Nuevo proyecto: adoquinamiento en casa -->
+   <article class="project-card project-card--reverse reveal">
+    <div class="project-media project-media--grid">
+     <figure><img src="imagenes/proyectos/adoquinamiento-en-casa-1.jpg" alt="Adoquinamiento residencial con piezas cuadradas en tonos claros" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/adoquinamiento-en-casa-2.jpg" alt="Patio adoquinado frente a una vivienda" loading="lazy"></figure>
+    </div>
+    <div class="project-info"><p class="project-info__tag">ADOQUINAMIENTO RESIDENCIAL</p><h3>Adoquinamiento de casas, adoquín cuadrado y sus colores</h3><p>Instalación de adoquines en espacios residenciales, patios y entradas de vivienda.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Patio y acceso residencial</dd></div><div><dt>Diseño</dt><dd>Combinación de tonos y formatos</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquinamiento residencial">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+
+   <!-- Proyecto que también aparece en Inicio -->
+   <article class="project-card reveal">
+    <div class="project-media project-media--carousel" data-carousel>
+     <div class="carousel__stage">
+      <figure class="carousel__slide is-active"><img src="imagenes/proyectos/adoquinamientos-1.jpg" alt="Camino adoquinado entre árboles" loading="lazy"></figure>
+      <figure class="carousel__slide"><img src="imagenes/proyectos/adoquinamientos-2.jpg" alt="Calle adoquinada con casas de colores" loading="lazy"></figure>
+      <figure class="carousel__slide"><img src="imagenes/proyectos/adoquinamientos-3.jpg" alt="Camino adoquinado con vista a las montañas" loading="lazy"></figure>
+      <figure class="carousel__slide"><img src="imagenes/proyectos/adoquinamientos-4.jpg" alt="Calle con adoquín recién instalado entre muros" loading="lazy"></figure>
+      <figure class="carousel__slide"><img src="imagenes/proyectos/adoquinamientos-5.jpg" alt="Adoquín colocado sobre cama de arena" loading="lazy"></figure>
+     </div>
+     <div class="carousel__dots"><button type="button" class="carousel__dot is-active" aria-label="Ir a la foto 1"></button><button type="button" class="carousel__dot" aria-label="Ir a la foto 2"></button><button type="button" class="carousel__dot" aria-label="Ir a la foto 3"></button><button type="button" class="carousel__dot" aria-label="Ir a la foto 4"></button><button type="button" class="carousel__dot" aria-label="Ir a la foto 5"></button></div>
+    </div>
+    <div class="project-info"><p class="project-info__tag">ADOQUINAMIENTO</p><h3>Adoquinamientos</h3><p>Calles y caminos adoquinados con adoquín de Super Block, en distintos entornos y condiciones de obra.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Adoquinamiento de calles y caminos</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquines">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+
+   <!-- Nueva foto editada: únicamente se retiraron personas y camión -->
+   <article class="project-card project-card--reverse reveal">
+    <div class="project-media project-media--grid"><figure><img src="imagenes/proyectos/adoquinamiento-calles-editada.jpg" alt="Camino adoquinado con piezas grises tipo cruz" loading="lazy"></figure><figure><img src="imagenes/proyectos/adoquinamiento-calle-comunidad-2.jpg" alt="Detalle de adoquín tipo cruz instalado en una calle" loading="lazy"></figure></div>
+    <div class="project-info"><p class="project-info__tag">ADOQUINAMIENTO DE CALLES</p><h3>Adoquinamiento de calles</h3><p>Camino adoquinado con piezas de concreto tipo cruz. La fotografía muestra el avance de instalación y el acabado del pavimento.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Adoquinamiento de calle</dd></div><div><dt>Adoquín</dt><dd>Tipo cruz · color gris</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquinamiento de calles">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+
+   <!-- Proyecto que también aparece en Inicio -->
+   <article class="project-card reveal">
+    <div class="project-media project-media--grid">
+     <figure><img src="imagenes/proyectos/adoquinamiento-1.jpg" alt="Adoquín gris, rojo y café junto al borde de la calle" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/adoquinamiento-2.jpg" alt="Camino adoquinado al atardecer" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/adoquinamiento-3.jpg" alt="Adoquín en proceso de instalación" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/adoquinamiento-4.jpg" alt="Camino adoquinado entre árboles" loading="lazy"></figure>
+    </div>
+    <div class="project-info"><p class="project-info__tag">ADOQUINAMIENTO</p><h3>Adoquinamiento</h3><p>Camino adoquinado con adoquín de Super Block en tonos gris, rojo y café.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Adoquinamiento</dd></div><div><dt>Colores</dt><dd><span class="swatch swatch--gris" aria-hidden="true"></span> Gris, <span class="swatch swatch--rojo" aria-hidden="true"></span> rojo y <span class="swatch swatch--cafe" aria-hidden="true"></span> café</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquines">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+
+   <!-- Nuevo proyecto: calles de comunidades -->
+   <article class="project-card project-card--reverse reveal">
+    <div class="project-media project-media--single">
+     <figure><img src="imagenes/proyectos/adoquinamiento-calles-comunidades.jpg" alt="Calle de comunidad adoquinada con piezas tipo cruz" loading="lazy"></figure>
+    </div>
+    <div class="project-info"><p class="project-info__tag">INFRAESTRUCTURA COMUNITARIA</p><h3>Adoquinamiento de calles de comunidades</h3><p>Mejoramiento de vías de circulación en comunidades mediante la colocación de adoquín de concreto.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Adoquinamiento de calle comunitaria</dd></div><div><dt>Adoquín</dt><dd>Tipo cruz · color gris</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquinamiento de calles de comunidades">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+
+   <!-- Nuevo proyecto: adoquín cuadrado en varios colores -->
+   <article class="project-card reveal">
+    <div class="project-media project-media--grid">
+     <figure><img src="imagenes/proyectos/adoquinamiento-cuadrado-colores.jpg" alt="Adoquín cuadrado en tonos rojo, gris y café instalado en una calle" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/adoquinamiento-en-casa-4.jpg" alt="Detalle de adoquines rectangulares en tonos claros" loading="lazy"></figure>
+    </div>
+    <div class="project-info"><p class="project-info__tag">ADOQUÍN CUADRADO</p><h3>Adoquinamiento con adoquín cuadrado</h3><p>Superficies adoquinadas con combinación de piezas en tonos rojo, gris y café.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Adoquinamiento</dd></div><div><dt>Formato</dt><dd>Adoquín cuadrado</dd></div><div><dt>Colores</dt><dd><span class="swatch swatch--rojo" aria-hidden="true"></span> Rojo, <span class="swatch swatch--gris" aria-hidden="true"></span> gris y <span class="swatch swatch--cafe" aria-hidden="true"></span> café</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquín cuadrado de colores">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+
+   <!-- Proyecto independiente: Residenciales Monte Grande -->
+   <article class="project-card reveal">
+    <div class="project-media project-media--grid">
+     <figure><img src="imagenes/proyectos/residenciales-monte-grande-1.webp" alt="Detalle del adoquín tipo cruz instalado en Residenciales Monte Grande" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/residenciales-monte-grande-2.webp" alt="Área de adoquinamiento en Residenciales Monte Grande" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/residenciales-monte-grande-3.webp" alt="Instalación de adoquín tipo cruz en Residenciales Monte Grande" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/residenciales-monte-grande-4.webp" alt="Vista general del área adoquinada en Residenciales Monte Grande" loading="lazy"></figure>
+    </div>
+    <div class="project-info"><p class="project-info__tag">PROYECTO RESIDENCIAL</p><h3>Residenciales Monte Grande</h3><p>Adoquinamiento de áreas de circulación con adoquín de concreto tipo cruz, en acabado gris.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Adoquinamiento residencial</dd></div><div><dt>Adoquín</dt><dd>Tipo cruz · color gris</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquinamiento Residenciales Monte Grande">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+
+   <!-- Proyecto independiente: nuevo adoquinamiento de calles con adoquín tipo cruz -->
+   <article class="project-card reveal">
+    <div class="project-media project-media--grid">
+     <figure><img src="imagenes/proyectos/adoquinamiento-calles-tipo-cruz-1.webp" alt="Calle adoquinada con adoquín tipo cruz" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/adoquinamiento-calles-tipo-cruz-2.webp" alt="Vista cercana de la calle adoquinada con adoquín tipo cruz" loading="lazy"></figure>
+     <figure><img src="imagenes/proyectos/adoquinamiento-calles-tipo-cruz-3.webp" alt="Vista adicional del adoquinamiento de calle con adoquín tipo cruz" loading="lazy"></figure>
+    </div>
+    <div class="project-info"><p class="project-info__tag">ADOQUINAMIENTO DE CALLES</p><h3>Adoquinamiento de calles – Adoquín tipo cruz</h3><p>Proyecto de adoquinamiento de calles con piezas de concreto tipo cruz, en color gris.</p><dl class="project-specs"><div><dt>Obra</dt><dd>Adoquinamiento de calles</dd></div><div><dt>Adoquín</dt><dd>Tipo cruz · color gris</dd></div></dl><a class="button button--dark" href="index.html#contacto" data-product="Adoquinamiento de calles con adoquín tipo cruz">Cotizar un proyecto similar <span aria-hidden="true">↗</span></a></div>
+   </article>
+  </div>
+
+  <p class="projects-note">¿Tienes un proyecto en mente? Escríbenos para consultar opciones de adoquín, disponibilidad y cotización.</p>
+ </section>
+</main>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotografía ampliada" hidden>
+  <button class="lightbox__close" type="button" aria-label="Cerrar fotografía">✕</button>
+  <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Fotografía anterior">‹</button>
+  <img class="lightbox__img" alt="">
+  <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Fotografía siguiente">›</button>
+  <p class="lightbox__count" aria-live="polite"></p>
+</div>
+<footer class="site-footer"><div class="container footer-bottom"><a href="privacidad.html">Política de privacidad</a><a href="index.html">Volver al inicio ↑</a></div></footer>
+</body></html>
